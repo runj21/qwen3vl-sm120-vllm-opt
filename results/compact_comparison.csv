@@ -1,0 +1,4 @@
+﻿arm,tokens,schema_pass,schema_total,detections,obstacles_hit,unmatched_boxed_frames,grilles_typed,grilles_box_only,peak_mib,mm_hits,tpot_ms_p50,tpot_ms_p95,e2e_ms_p50,e2e_ms_p95
+NVFP4 CUTLASS,636,20,20,14,6,6,1,2,8703,0,9.341,9.502,403.173,812.235
+NVFP4 + FP8 head default JSON,989,20,20,15,8,5,1,2,8749,0,8.276,8.482,477.61,1046.307
+NVFP4 + FP8 head compact JSON,598,20,20,14,5,7,1,2,8647,0,8.234,8.428,364.283,447.386

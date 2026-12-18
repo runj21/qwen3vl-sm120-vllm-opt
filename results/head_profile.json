@@ -1,0 +1,13 @@
+{
+  "trace": "mixed_64_rank0.1797531351765148533.pt.trace.json.gz",
+  "head_invocations": 64,
+  "correlated_gpu_ms": 58.17477800000002,
+  "kernels": [
+    {
+      "name": "void marlin::Marlin<1125899906909960l, 2814749767172868l, 1125899906909960l, 1125899906909960l, 256, 1, 8, 8, true, 4, -1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int, int, int, int, int*, bool, bool, bool, int)",
+      "calls": 64,
+      "ms": 58.17477800000002,
+      "sample_correlation": 39708
+    }
+  ]
+}

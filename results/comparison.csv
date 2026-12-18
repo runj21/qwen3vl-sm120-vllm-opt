@@ -1,0 +1,4 @@
+﻿arm,peak_mib,natural_total_tokens,natural_schema_pass,natural_schema_total,natural_true_hit,natural_gt,fixed64_prefill_p50_ms,fixed64_prefill_p95_ms,fixed64_ttft_p50_ms,fixed64_ttft_p95_ms,fixed64_tpot_p50_ms,fixed64_tpot_p95_ms,fixed64_e2e_p50_ms,fixed64_e2e_p95_ms,natural_e2e_p50_ms,natural_e2e_p95_ms
+NVFP4-W4A4 CUTLASS Graph,8703,636,20,20,6,17,44.793,46.634,52.53,55.287,8.918,9.02,656.91,661.326,403.173,812.235
+W4A16-Marlin Graph,8757,528,20,20,4,17,75.395,76.556,83.101,84.56,8.364,8.537,652.974,657.523,273.403,723.745
+NVFP4 main + FP8 head,8749,989,20,20,8,17,41.902,42.524,50.206,50.852,7.848,7.877,591.702,597.252,477.61,1046.307
